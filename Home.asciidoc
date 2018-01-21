@@ -1,0 +1,13 @@
+Welcome to the SYSTEME-EXPERT-Familial wiki!
+
+Projet Requirement : 
+
+- Web Server : XAMPP and make sure that Safe Mode is off in php.ini 
+
+- SWIL-PROLOG : install the program to run prolog codes
+
+- adding path of SWIlPROLOG bin to Enviroment Variable PATH : 
+
+this allow us to call prolog to execute our code within PHP
+
+
